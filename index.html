@@ -173,4 +173,15 @@ else if(a=="shut")shut()});
 document.addEventListener("input",function(e){if(e.target.id=="q"){V.q=e.target.value;grid()}});
 document.addEventListener("keydown",function(e){if(e.key=="Escape")shut()});
 render();
-</script></body></html>
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = "https://yofdaemegejryymipzyk.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_ZCq-juf8zpwOII2ZIaXkKw_la2Aq5Kz";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+</script>
+</body></html>
